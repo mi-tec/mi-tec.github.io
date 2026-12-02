@@ -240,7 +240,7 @@ function ProjectCard({ project }: { project: Project }) {
 }
 
 export function Work() {
-  const [filter, setFilter] = useState<"fun" | "all" | "client" | "engineering">("fun");
+  const [filter, setFilter] = useState<"fun" | "all" | "client" | "engineering">("all");
   const filters = [
     { key: "all", label: "--all" },
     { key: "fun", label: "--fun-projects" },
