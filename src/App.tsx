@@ -1,61 +1,25 @@
-import { ArrowDownRight, ArrowRight, ArrowUpRight, Github, Linkedin, Mail, MapPin, Phone } from "lucide-react";
+import {
+  Contact,
+  Experience,
+  Footer,
+  Header,
+  Hero,
+  Services,
+  Work,
+} from "./components/PortfolioSections";
 
-const experience = [
-  { period: "2023 — PRESENT", role: "Senior Software Engineer", company: "XGEN Group", place: "Remote · Colombo, Sri Lanka", details: ["Building APIs and business logic for a Loan Origination System with Node.js.", "Developing React interfaces and optimizing Oracle SQL queries and Redis caching."] },
-  { period: "2022 — 2023", role: "Software Engineer", company: "DxDy · SmallAxe", place: "WordPress development", details: ["Delivered two full-stack WordPress projects with modular Twig templates.", "Built responsive interfaces, custom post types, plugins, and themes."] },
-  { period: "2016 — 2022", role: "Senior Web Developer", company: "EmarketingEYE", place: "Promoted from Trainee Web Developer", details: ["Created around 20 custom WordPress websites, themes, plugins, APIs, and content models.", "Led and mentored developers, reviewed code, and guided projects through delivery."] },
-];
-
-const projects = [
-  { name: "Epic Sri Lanka Holidays", type: "Travel · WordPress", url: "https://www.epicsrilankaholidays.com/", color: "from-[#c5d9d0] to-[#e3e8dc]", mark: "E" },
-  { name: "Boutique Collection by Amaya", type: "Hospitality · WordPress", url: "https://www.boutiquecollectionbyamaya.com/", color: "from-[#e6d8c5] to-[#e9e6dc]", mark: "B" },
-  { name: "Global Energy Alliances", type: "Energy · WordPress", url: "https://energyalliance.org/", color: "from-[#c5d1d7] to-[#e1e5df]", mark: "G" },
-  { name: "What We Owe The Future", type: "Editorial · WordPress", url: "https://whatweowethefuture.com/", color: "from-[#d4c8d9] to-[#e8e0e5]", mark: "W" },
-  { name: "The Chicago School Giving", type: "Nonprofit · WordPress", url: "https://giving.thechicagoschool.edu/", color: "from-[#d8d2be] to-[#ebe8dd]", mark: "C" },
-];
-const skills = ["JavaScript", "Node.js", "React.js", "WordPress", "Twig", "Oracle SQL", "Redis", "MySQL", "REST APIs", "HTML & CSS", "Agile", "CI/CD"];
-
-function App() {
-  return <div className="min-h-screen overflow-hidden bg-[#101310] text-[#f1f2ec]">
-    <div className="fixed inset-0 -z-0 opacity-[.13]" aria-hidden="true" style={{ backgroundImage: "linear-gradient(rgba(177,195,156,.18) 1px, transparent 1px),linear-gradient(90deg,rgba(177,195,156,.18) 1px,transparent 1px)", backgroundSize: "72px 72px", maskImage: "linear-gradient(to bottom, black, transparent 85%)" }} />
-    <header className="relative z-10 mx-auto flex max-w-7xl items-center justify-between px-6 py-6 md:px-12">
-      <a href="#home" className="font-mono text-sm font-bold tracking-tight">migara<span className="text-[#c7f36b]">.dev</span></a>
-      <nav className="hidden gap-8 font-mono text-[11px] text-white/55 sm:flex"><a className="transition hover:text-[#c7f36b]" href="#about">ABOUT</a><a className="transition hover:text-[#c7f36b]" href="#experience">EXPERIENCE</a><a className="transition hover:text-[#c7f36b]" href="#work">WORK</a></nav>
-      <a href="#contact" className="rounded-full border border-white/20 px-4 py-2 font-mono text-[11px] transition hover:border-[#c7f36b] hover:text-[#c7f36b]">CONTACT <ArrowUpRight className="ml-1 inline" size={13} /></a>
-    </header>
-
-    <main className="relative z-10 mx-auto max-w-7xl px-6 md:px-12">
-      <section id="home" className="grid min-h-[680px] items-center gap-14 pb-24 pt-20 lg:grid-cols-[1.1fr_.9fr]">
-        <div>
-          <p className="mb-8 flex items-center gap-3 font-mono text-[11px] uppercase tracking-[.2em] text-[#c7f36b]"><span className="h-px w-8 bg-[#c7f36b]" /> Senior software engineer · Norwich, UK</p>
-          <h1 className="max-w-4xl text-[clamp(3.6rem,8.4vw,8rem)] font-semibold leading-[.88] tracking-[-.08em]">Engineering<br /><span className="text-[#c7f36b]">the useful</span><br />and the <span className="font-serif font-normal italic">beautiful.</span></h1>
-          <p className="mt-9 max-w-xl text-base leading-7 text-white/55 md:text-lg">I’m Migara — a full-stack engineer with almost 10 years of experience building resilient web products, high-performance systems, and thoughtful digital experiences.</p>
-          <div className="mt-9 flex flex-wrap gap-3"><a href="#work" className="rounded-full bg-[#c7f36b] px-6 py-3 text-sm font-semibold text-[#171b12] transition hover:bg-white">Explore selected work <ArrowDownRight className="ml-2 inline" size={16} /></a><a href="/Migara_Karunarathne_CV.pdf" target="_blank" rel="noreferrer" className="rounded-full border border-white/20 px-6 py-3 text-sm text-white/75 transition hover:border-white hover:text-white">View résumé <ArrowUpRight className="ml-1 inline" size={14} /></a></div>
-        </div>
-        <div className="relative mx-auto w-full max-w-[490px]">
-          <div className="absolute -inset-6 rounded-[2rem] border border-[#c7f36b]/15" />
-          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#181c18] shadow-2xl shadow-black/30">
-            <div className="flex items-center justify-between border-b border-white/10 px-5 py-4"><div className="flex gap-1.5"><span className="h-2 w-2 rounded-full bg-[#ff756b]"/><span className="h-2 w-2 rounded-full bg-[#e9c66b]"/><span className="h-2 w-2 rounded-full bg-[#9fca76]"/></div><span className="font-mono text-[10px] text-white/35">migara.ts</span><span className="w-8"/></div>
-            <div className="p-6 font-mono text-xs leading-7 sm:p-9 sm:text-sm"><div className="text-white/30">01&nbsp; <span className="text-[#c7f36b]">const</span> engineer = &#123;</div><div className="pl-8 text-white/60">name: <span className="text-[#e9c66b]">"Migara Karunarathne"</span>,</div><div className="pl-8 text-white/60">focus: [</div><div className="pl-14 text-[#b0d8ff]">"full-stack engineering",</div><div className="pl-14 text-[#b0d8ff]">"scalable systems",</div><div className="pl-14 text-[#b0d8ff]">"human-friendly UX"</div><div className="pl-8 text-white/60">],</div><div className="pl-8 text-white/60">experience: <span className="text-[#e9c66b]">"~10 years"</span>,</div><div className="pl-8 text-white/60">location: <span className="text-[#e9c66b]">"Norwich, UK"</span>,</div><div className="pl-8 text-white/60">currentlyBuilding: <span className="animate-pulse text-[#c7f36b]">▍</span></div><div className="text-white/30">&#125;;</div><div className="mt-9 flex items-center gap-2 border-t border-white/10 pt-5 text-[10px] text-white/40"><span className="h-1.5 w-1.5 rounded-full bg-[#c7f36b] shadow-[0_0_10px_#c7f36b]"/> OPEN TO THE RIGHT OPPORTUNITY</div></div>
-          </div>
-          <div className="absolute -bottom-8 -right-5 flex h-20 w-20 rotate-6 items-center justify-center rounded-full bg-[#c7f36b] font-mono text-[10px] font-bold leading-4 text-[#171b12] shadow-xl shadow-black/30">BUILD<br/>WITH<br/>CARE ↗</div>
-        </div>
-      </section>
-
-      <div className="border-y border-white/10 py-5"><div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 font-mono text-[10px] uppercase tracking-[.18em] text-white/35 md:justify-between"><span>JavaScript</span><span className="text-[#c7f36b]">✳</span><span>Node.js</span><span className="text-[#c7f36b]">✳</span><span>React</span><span className="text-[#c7f36b]">✳</span><span>WordPress</span><span className="text-[#c7f36b]">✳</span><span>Redis</span><span className="text-[#c7f36b]">✳</span><span>Oracle SQL</span></div></div>
-
-      <section id="about" className="grid gap-10 border-b border-white/10 py-24 md:grid-cols-[.7fr_1.3fr] md:py-32"><div><p className="section-kicker-dark">01 / About</p><h2 className="mt-5 text-3xl font-semibold tracking-[-.05em] md:text-4xl">Thoughtful code.<br/><span className="font-serif font-normal italic text-[#c7f36b]">Practical impact.</span></h2></div><div><p className="max-w-3xl text-xl leading-9 text-white/75">I enjoy untangling complex problems and turning them into useful, dependable software. My work spans full-stack product development, performance tuning, and helping teams do their best work.</p><p className="mt-5 max-w-2xl leading-7 text-white/45">From contributing to a loan origination system to crafting bespoke WordPress experiences, I bring a calm, practical approach and care about the details users feel.</p><div className="mt-10 grid grid-cols-3 gap-4 border-t border-white/10 pt-6"><div><p className="text-3xl font-semibold tracking-tight text-[#c7f36b]">~10</p><p className="mt-2 font-mono text-[9px] uppercase tracking-wider text-white/40">Years experience</p></div><div><p className="text-3xl font-semibold tracking-tight text-[#c7f36b]">20+</p><p className="mt-2 font-mono text-[9px] uppercase tracking-wider text-white/40">Websites shipped</p></div><div><p className="text-3xl font-semibold tracking-tight text-[#c7f36b]">3</p><p className="mt-2 font-mono text-[9px] uppercase tracking-wider text-white/40">Teams grown with</p></div></div><p className="mt-8 flex items-center gap-2 font-mono text-[11px] text-white/40"><MapPin size={14} className="text-[#c7f36b]"/> NORWICH, UNITED KINGDOM</p></div></section>
-
-      <section id="experience" className="border-b border-white/10 py-24 md:py-32"><div className="mb-12 flex flex-wrap items-end justify-between gap-5"><div><p className="section-kicker-dark">02 / Experience</p><h2 className="mt-5 text-3xl font-semibold tracking-[-.05em] md:text-4xl">The path so far.</h2></div><p className="max-w-sm text-sm leading-6 text-white/40">Learning, shipping, and growing alongside talented people.</p></div><div className="grid gap-3">{experience.map((job, i)=><article key={job.company} className="group grid gap-5 rounded-2xl border border-white/[.08] bg-white/[.025] p-6 transition hover:border-[#c7f36b]/35 hover:bg-white/[.045] md:grid-cols-[.4fr_1.2fr_1fr] md:gap-8 md:p-8"><div className="font-mono text-[10px] tracking-[.12em] text-[#c7f36b]/70">0{i+1} <span className="ml-2 text-white/30">{job.period}</span></div><div><h3 className="text-lg font-semibold">{job.role}</h3><p className="mt-1 text-sm text-white/50">{job.company}</p><p className="mt-1 text-xs text-white/30">{job.place}</p></div><ul className="grid gap-2">{job.details.map(detail=><li key={detail} className="flex gap-2 text-xs leading-5 text-white/45"><span className="text-[#c7f36b]">↳</span>{detail}</li>)}</ul></article>)}</div></section>
-
-      <section className="grid gap-10 border-b border-white/10 py-24 md:grid-cols-[.7fr_1.3fr] md:py-28"><div><p className="section-kicker-dark">03 / Toolkit</p><h2 className="mt-5 text-3xl font-semibold tracking-[-.05em] md:text-4xl">Built for the<br/>whole stack.</h2></div><div><p className="max-w-lg leading-7 text-white/45">A versatile set of tools for making robust products from first request to final pixel.</p><div className="mt-7 flex flex-wrap gap-2">{skills.map(skill=><span key={skill} className="rounded-lg border border-white/10 bg-white/[.03] px-4 py-2.5 font-mono text-[11px] text-white/65 transition hover:border-[#c7f36b]/50 hover:text-[#c7f36b]">{skill}</span>)}</div></div></section>
-
-      <section id="work" className="border-b border-white/10 py-24 md:py-32"><div className="mb-12 flex flex-wrap items-end justify-between gap-5"><div><p className="section-kicker-dark">04 / Selected work</p><h2 className="mt-5 text-3xl font-semibold tracking-[-.05em] md:text-4xl">Made for the real world.</h2></div><a href="https://github.com/mi-tec" target="_blank" rel="noreferrer" className="font-mono text-[11px] text-white/45 transition hover:text-[#c7f36b]">MORE ON GITHUB <ArrowRight className="ml-2 inline" size={14}/></a></div><div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{projects.map((p,i)=><a key={p.name} href={p.url} target="_blank" rel="noreferrer" className="group rounded-2xl border border-white/10 bg-[#191d19] p-3 transition duration-300 hover:-translate-y-1 hover:border-[#c7f36b]/40"><div className={`relative flex aspect-[1.45] items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br ${p.color}`}><div className="absolute inset-0 opacity-30" style={{backgroundImage:"linear-gradient(135deg,transparent 49.6%,rgba(16,19,16,.18) 50%,transparent 50.4%)",backgroundSize:"22px 22px"}}/><span className="relative font-serif text-7xl italic text-[#182019]/35 transition duration-500 group-hover:scale-110 group-hover:text-[#182019]/60">{p.mark}</span><span className="absolute left-4 top-4 rounded-full bg-black/10 px-2.5 py-1 font-mono text-[9px] uppercase tracking-wider text-black/55">0{i+1}</span><span className="absolute bottom-3 right-3 flex h-9 w-9 items-center justify-center rounded-full bg-[#101310]/80 text-white transition group-hover:bg-[#101310] group-hover:text-[#c7f36b]"><ArrowUpRight size={16}/></span></div><div className="px-2 pb-2 pt-5"><h3 className="text-sm font-medium text-white/85">{p.name}</h3><p className="mt-1.5 font-mono text-[9px] uppercase tracking-wider text-white/35">{p.type}</p></div></a>)}</div></section>
-
-      <section id="contact" className="my-20 overflow-hidden rounded-3xl border border-[#c7f36b]/20 bg-[#c7f36b] px-7 py-12 text-[#151911] md:my-28 md:px-14 md:py-16"><div className="grid gap-10 md:grid-cols-[1fr_auto] md:items-end"><div><p className="font-mono text-[10px] uppercase tracking-[.2em] opacity-60">Have a good one in mind?</p><h2 className="mt-5 text-4xl font-semibold leading-[.98] tracking-[-.07em] md:text-6xl">Let’s make<br/><span className="font-serif font-normal italic">something matter.</span></h2></div><a href="mailto:migara1225@gmail.com" className="inline-flex w-fit items-center gap-3 rounded-full bg-[#151911] px-6 py-3 text-sm font-medium text-white transition hover:bg-[#2c3425]">Start a conversation <ArrowUpRight size={16}/></a></div><div className="mt-12 flex flex-wrap gap-x-7 gap-y-3 border-t border-black/15 pt-6 text-xs text-black/65"><a href="mailto:migara1225@gmail.com" className="hover:text-black"><Mail className="mr-2 inline" size={14}/>migara1225@gmail.com</a><a href="tel:+447863543854" className="hover:text-black"><Phone className="mr-2 inline" size={14}/>+44 7863 543854</a><a href="https://www.linkedin.com/in/migarak/" target="_blank" rel="noreferrer" className="hover:text-black"><Linkedin className="mr-2 inline" size={14}/>LinkedIn</a><a href="https://github.com/mi-tec" target="_blank" rel="noreferrer" className="hover:text-black"><Github className="mr-2 inline" size={14}/>GitHub</a></div></section>
-    </main>
-    <footer className="relative z-10 mx-auto flex max-w-7xl flex-wrap justify-between gap-3 px-6 pb-8 font-mono text-[9px] uppercase tracking-wider text-white/30 md:px-12"><span>© {new Date().getFullYear()} Migara Karunarathne</span><span>Designed and engineered with care</span></footer>
-  </div>;
+export default function App() {
+  return (
+    <div className="min-h-screen bg-surface text-on-surface antialiased">
+      <Header />
+      <main id="top" className="flex-1">
+        <Hero />
+        <Services />
+        <Work />
+        <Experience />
+        <Contact />
+      </main>
+      <Footer />
+    </div>
+  );
 }
-
-export default App;
